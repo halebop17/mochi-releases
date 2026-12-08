@@ -1,3 +1,5 @@
+<img src="icon.png" width="128" height="128" alt="Mochi Press icon">
+
 # Mochi Press
 
 A free archive utility for macOS. Open, extract and create ZIP, 7z, RAR, TAR and more, right from Finder.
