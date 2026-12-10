@@ -3,22 +3,23 @@
     <channel>
         <title>Mochi Press</title>
         <item>
-            <title>Mochi Press 1.1.3</title>
-            <pubDate>Tue, 08 Dec 2026 03:14:43 +0000</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <title>Mochi Press 1.2</title>
+            <pubDate>Thu, 10 Dec 2026 05:55:44 +0000</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <ul>
-<li>The progress panel stays a manageable size during big batches: older finished items collapse into one line, and the Clear button is always within reach.</li>
-<li>Fixed: archives extracted into some system folders (such as /tmp) failed with "path traversal rejected".</li>
-<li>Fixed: compressing folders whose names contain a dot (like "Sound Library Vol. 2") cut the name short, so several folders were saved under the same name and overwrote each other.</li>
-<li>Compressing never silently replaces an existing archive any more: a name that's already taken gets " 2", " 3" and so on, like Finder.</li>
-<li>Fixed: extracting a large archive from the Finder menu or a Quick Action could freeze Mochi Press. Extraction from Finder now shows the progress panel, like double-clicking an archive does.</li>
-<li>Mochi Press can now be set as the default app for RAR, CAB, .tgz, .tbz2, .xz and .txz archives.</li>
+<li>Password-protected 7z and RAR archives can now be opened and extracted, including archives that hide their file names. Mochi Press asks for the password when you open the archive, extract it from Finder or a Quick Action, or drag files out of it.</li>
+<li>Archives whose files use different passwords: Mochi Press extracts everything the first password opens, then asks for the next one.</li>
+<li>A wrong password now says so, instead of silently doing nothing.</li>
+<li>You can now drag files out of a password-protected archive to Finder.</li>
+<li>Passwords are no longer visible to other apps on your Mac while Mochi Press compresses or extracts.</li>
+<li>Fixed: passwords with accented letters (like "pässwörd") didn't match the same password in other apps. New archives work everywhere, and Mochi Press still opens the ones it made before.</li>
+<li>Fixed: creating a password-protected ZIP split into parts always failed.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.1.3/Mochi-Press-1.1.3.dmg" type="application/octet-stream" sparkle:edSignature="WyeG1sNXu56AuM9y3YzutKdMwn9j8KhXz22oGdVy5tHlKykXju5w39jWTUQQKQKvoUKFuTE+VFkncKS6wcz4Cw==" length="10999013"/>
+            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.2/Mochi-Press-1.2.dmg" type="application/octet-stream" sparkle:edSignature="/ngxQreLiqBqsIF1AW3m4pUi/iLLvXzNYtk5OI2wb3+Yn7Bb3xs03TjargRVVInm0QqcME+YiqDwSCQgNKriDw==" length="11024713"/>
         </item>
     </channel>
 </rss>
