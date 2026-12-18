@@ -3,18 +3,17 @@
     <channel>
         <title>Mochi Press</title>
         <item>
-            <title>Mochi Press 1.2.1</title>
-            <pubDate>Fri, 18 Dec 2026 16:30:05 +0000</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <title>Mochi Press 1.2.2</title>
+            <pubDate>Fri, 18 Dec 2026 19:22:47 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <ul>
-<li>Report a Problem… (Help menu) and a new Support tab in Settings send bug reports, ideas and questions with screenshots straight to Monokern support.</li>
-<li>Help menu: Mochi Press Manual and What's New in Mochi Press open the manual and changelog on monokern.app.</li>
+<li>Fixed: the main window asked you to enable the Finder extension even when you had turned off “Show Mochi Press in Finder context menu” in Settings.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.2.1/Mochi-Press-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="sJc2efKmlwVyeEnLVwVPYPZSx3DcO3u02IOgsieek93Q9EPD6Wr9qfiKqqyx7WvErXC/G4XrHaHrEyd0Q1CaAg==" length="11375059"/>
+            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.2.2/Mochi-Press-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="+IWhslRUyfrdhz6EpBThw/CBd7qx6ZpGHJ2H/2kqUTDVs7aOOZdfvPRJNmUiBCUebc+Uvn/TJUyg1rTyiV4IAg==" length="11375112"/>
         </item>
     </channel>
 </rss>
