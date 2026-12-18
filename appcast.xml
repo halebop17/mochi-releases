@@ -3,23 +3,18 @@
     <channel>
         <title>Mochi Press</title>
         <item>
-            <title>Mochi Press 1.2</title>
-            <pubDate>Thu, 10 Dec 2026 05:55:44 +0000</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <title>Mochi Press 1.2.1</title>
+            <pubDate>Fri, 18 Dec 2026 16:30:05 +0000</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <ul>
-<li>Password-protected 7z and RAR archives can now be opened and extracted, including archives that hide their file names. Mochi Press asks for the password when you open the archive, extract it from Finder or a Quick Action, or drag files out of it.</li>
-<li>Archives whose files use different passwords: Mochi Press extracts everything the first password opens, then asks for the next one.</li>
-<li>A wrong password now says so, instead of silently doing nothing.</li>
-<li>You can now drag files out of a password-protected archive to Finder.</li>
-<li>Passwords are no longer visible to other apps on your Mac while Mochi Press compresses or extracts.</li>
-<li>Fixed: passwords with accented letters (like "pässwörd") didn't match the same password in other apps. New archives work everywhere, and Mochi Press still opens the ones it made before.</li>
-<li>Fixed: creating a password-protected ZIP split into parts always failed.</li>
+<li>Report a Problem… (Help menu) and a new Support tab in Settings send bug reports, ideas and questions with screenshots straight to Monokern support.</li>
+<li>Help menu: Mochi Press Manual and What's New in Mochi Press open the manual and changelog on monokern.app.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.2/Mochi-Press-1.2.dmg" type="application/octet-stream" sparkle:edSignature="/ngxQreLiqBqsIF1AW3m4pUi/iLLvXzNYtk5OI2wb3+Yn7Bb3xs03TjargRVVInm0QqcME+YiqDwSCQgNKriDw==" length="11024713"/>
+            <enclosure url="https://github.com/halebop17/mochi-releases/releases/download/v1.2.1/Mochi-Press-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="sJc2efKmlwVyeEnLVwVPYPZSx3DcO3u02IOgsieek93Q9EPD6Wr9qfiKqqyx7WvErXC/G4XrHaHrEyd0Q1CaAg==" length="11375059"/>
         </item>
     </channel>
 </rss>
